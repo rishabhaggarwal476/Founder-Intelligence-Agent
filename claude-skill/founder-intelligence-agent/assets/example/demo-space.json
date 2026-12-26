@@ -1,0 +1,200 @@
+{
+ "team": [
+  {
+   "id": "demo-maya",
+   "name": "Maya Example",
+   "role": "Associate",
+   "email": "maya@example.com",
+   "active": true,
+   "added": "2026-01-05T09:00:00Z"
+  },
+  {
+   "id": "demo-dev",
+   "name": "Dev Sample",
+   "role": "Analyst",
+   "email": "",
+   "active": true,
+   "added": "2026-01-05T09:01:00Z"
+  },
+  {
+   "id": "demo-dev2",
+   "name": "Dev Sample",
+   "role": "Partner",
+   "email": "",
+   "active": true,
+   "added": "2026-01-06T09:00:00Z"
+  },
+  {
+   "id": "demo-noor",
+   "name": "Noor Placeholder",
+   "role": "Intern",
+   "email": "",
+   "active": false,
+   "added": "2026-01-05T09:02:00Z"
+  }
+ ],
+ "when": {
+  "example-larkfield": "2026-01-15T11:20:00Z",
+  "example-fernleaf": "2026-01-14T10:05:00Z",
+  "example-connected": "2026-01-16T15:40:00Z",
+  "other": "2026-01-13T09:00:00Z"
+ },
+ "audit": [
+  {
+   "at": "2026-01-15T11:02:00Z",
+   "actor": "Maya Example",
+   "action": "Research started",
+   "field": "sources",
+   "to": "2 inputs, 1 questions",
+   "company": "Larkfield Sensors (fictional)",
+   "founder": "Tara Example",
+   "caseId": "example-larkfield",
+   "run": "example-larkfield-v01",
+   "version": 1
+  },
+  {
+   "at": "2026-01-15T11:20:00Z",
+   "actor": "Founder Intelligence Agent",
+   "kind": "Automated",
+   "action": "Brief prepared",
+   "field": "depth",
+   "to": "Preliminary",
+   "company": "Larkfield Sensors (fictional)",
+   "founder": "Tara Example",
+   "caseId": "example-larkfield",
+   "run": "example-larkfield-v01",
+   "version": 1
+  },
+  {
+   "at": "2026-01-14T10:01:00Z",
+   "actor": "Dev Sample (Analyst)",
+   "action": "Research started",
+   "field": "sources",
+   "to": "1 inputs, 0 questions",
+   "company": "Fernleaf Vision (fictional)",
+   "founder": "Ravi Example",
+   "caseId": "example-fernleaf",
+   "run": "example-fernleaf-v01",
+   "version": 1
+  },
+  {
+   "at": "2026-01-14T10:05:00Z",
+   "actor": "Founder Intelligence Agent",
+   "kind": "Automated",
+   "action": "Brief prepared",
+   "field": "depth",
+   "to": "Preliminary",
+   "company": "Fernleaf Vision (fictional)",
+   "founder": "Ravi Example",
+   "caseId": "example-fernleaf",
+   "run": "example-fernleaf-v01",
+   "version": 1
+  },
+  {
+   "at": "2026-01-16T15:22:00Z",
+   "actor": "Dev Sample (Partner)",
+   "action": "Research started",
+   "field": "sources",
+   "to": "2 inputs, 1 questions",
+   "company": "Larkfield Sensors (fictional, with history)",
+   "founder": "Tara Example",
+   "caseId": "example-connected",
+   "run": "example-connected-v01",
+   "version": 1
+  },
+  {
+   "at": "2026-01-16T15:40:00Z",
+   "actor": "Founder Intelligence Agent",
+   "kind": "Automated",
+   "action": "Brief prepared",
+   "field": "depth",
+   "to": "Preliminary",
+   "company": "Larkfield Sensors (fictional, with history)",
+   "founder": "Tara Example",
+   "caseId": "example-connected",
+   "run": "example-connected-v01",
+   "version": 1
+  },
+  {
+   "at": "2026-01-05T09:00:00Z",
+   "actor": "Name not selected",
+   "action": "Team member added",
+   "field": "name",
+   "to": "Maya Example"
+  },
+  {
+   "at": "2026-01-12T16:00:00Z",
+   "actor": "Maya Example",
+   "action": "Team member deactivated",
+   "field": "status",
+   "from": "Active",
+   "to": "Inactive",
+   "about": "Noor Placeholder"
+  },
+  {
+   "at": "2026-01-15T11:31:00Z",
+   "actor": "Maya Example",
+   "action": "Draft edited: email",
+   "field": "wording",
+   "from": "78 words",
+   "to": "74 words",
+   "company": "Larkfield Sensors (fictional)",
+   "caseId": "",
+   "founder": "Tara Example"
+  },
+  {
+   "at": "2026-01-15T11:33:00Z",
+   "actor": "Maya Example",
+   "action": "Word and PDF export",
+   "field": "file",
+   "to": "DEMO sample report",
+   "outcome": "Cancelled",
+   "company": "Larkfield Sensors (fictional)",
+   "caseId": "",
+   "founder": "Tara Example"
+  }
+ ],
+ "drafts": [
+  {
+   "id": "demo-form",
+   "draftId": "demo-form",
+   "runBy": "demo-maya",
+   "founder": "Omar Example",
+   "company": "Tidewell (fictional)",
+   "intro": {
+    "source": "Investment banker",
+    "org": "Example Advisory (fictional)"
+   },
+   "mine": [
+    {
+     "id": "a",
+     "text": "How many pilots turned into paid contracts?",
+     "priority": true
+    },
+    {
+     "id": "b",
+     "text": "What does it cost to install one unit?",
+     "priority": false
+    }
+   ],
+   "steps": {
+    "notes": "",
+    "actions": []
+   },
+   "skipDrive": false,
+   "text": "Tidewell (fictional) says it sells corrosion sensors for small jetties.",
+   "priv": true,
+   "ref": null,
+   "updated": "2026-01-16T17:05:00Z",
+   "inputs": [
+    {
+     "name": "tidewell-teaser.txt",
+     "kind": "file",
+     "text": "Fictional teaser. Three pilots. Price not stated.",
+     "status": "Read in full",
+     "note": "whole file. 49 characters"
+    }
+   ]
+  }
+ ]
+}
